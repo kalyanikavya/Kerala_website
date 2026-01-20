@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Thenmala Ecotourism</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    background:#f2f4f7;
+    line-height:1.6;
+}
+
+/* ---------- HEADER ---------- */
+header{
+    height:75vh;
+    background:url("https://media-cdn.tripadvisor.com/media/photo-s/0c/19/31/69/lovely-view-from-thenmala.jpg")
+    center/cover no-repeat;
+    position:relative;
+}
+
+/* ---------- NAVBAR ---------- */
+.nav-area{
+    list-style:none;
+    display:flex;
+    justify-content:flex-end;
+    padding:25px 40px;
+}
+
+.nav-area li{
+    margin-left:20px;
+}
+
+.nav-area li a{
+    text-decoration:none;
+    color:white;
+    padding:8px 15px;
+    font-size:16px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.nav-area li a:hover{
+    background:#1abc9c;
+    color:black;
+}
+
+/* ---------- TITLES ---------- */
+h1{
+    text-align:center;
+    margin:30px 0;
+    color:#0b3c5d;
+}
+
+.section{
+    max-width:1100px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ---------- IMAGE GRID ---------- */
+.image-grid{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+}
+
+.image{
+    width:32%;
+    margin-bottom:20px;
+    overflow:hidden;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.image img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.image:hover{
+    transform:scale(1.05);
+}
+
+/* ---------- FULL IMAGE ---------- */
+.banner img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer{
+    background:#2c3e50;
+    color:white;
+    padding:30px;
+    margin-top:40px;
+}
+
+.footer p{
+    text-align:center;
+    font-size:14px;
+}
+
+/* ---------- PAGINATION ---------- */
+.pagination{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.pagination a{
+    padding:10px 15px;
+    margin:0 5px;
+    border:1px solid #ddd;
+    color:black;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.pagination a.active{
+    background:#1abc9c;
+    color:white;
+}
+
+.pagination a:hover{
+    background:#ddd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<ul class="nav-area">
+    <li><a href="home.html">HOME</a></li>
+    <li><a href="home.html">THINGS TO DO</a></li>
+    <li><a href="home.html">EXPERIENCE KERALA</a></li>
+    <li><a href="signin.html">SIGN IN</a></li>
+    <li><a href="signup.html">SIGN UP</a></li>
+</ul>
+</header>
+
+<h1>Thenmala Ecotourism</h1>
+
+<div class="section">
+<p>
+Thenmala Ecotourism Promotion Society (TEPS) functions under the Department of Tourism,
+Government of Kerala. Thenmala is India’s first planned ecotourism destination, known for
+lush forests, adventure activities and scenic beauty.
+</p>
+</div>
+
+<div class="section image-grid">
+<div class="image">
+<img src="https://static2.tripoto.com/media/filter/nl/img/308363/TripDocument/1496649086_thenmala1.jpg">
+</div>
+<div class="image">
+<img src="https://media-cdn.tripadvisor.com/media/photo-s/06/f2/f2/01/thenmala-ecotourism-day.jpg">
+</div>
+<div class="image">
+<img src="https://keralatourism.travel/images/destinations/headers/thenmala-kerala-tourism-entry-fee-timings-holidays-reviews-header.jpg">
+</div>
+</div>
+
+<h1>Thenmala Attractions</h1>
+
+<div class="section image-grid">
+<div class="image">
+<img src="https://media-cdn.tripadvisor.com/media/photo-s/10/fc/0c/60/thenmala-dam.jpg">
+</div>
+<div class="image">
+<img src="https://www.freezonal.com/images/2017/01/thenmala-eco-tourism-kerala.jpg">
+</div>
+<div class="image">
+<img src="https://thumbs.dreamstime.com/b/thousand-island-lake-scenery-photo-was-taken-chunan-county-zhejiang-province-china-photo-taken-aug-th-62302201.jpg">
+</div>
+</div>
+
+<div class="section">
+<h1>Best Places to Visit in Thenmala</h1>
+<p>
+Thenmala offers boating, rope bridge, trekking, mountaineering, cycling,
+and musical fountains. It is also a popular shooting location.
+</p>
+</div>
+
+<div class="footer">
+<p>
+Department of Tourism, Government of Kerala<br>
+Phone: +91 471 2321132 | Email: info@keralatourism.org
+</p>
+
+<div class="pagination">
+<a href="#">&laquo;</a>
+<a class="active" href="#">1</a>
+<a href="#">2</a>
+<a href="#">3</a>
+<a href="#">&raquo;</a>
+</div>
+</div>
+
+</body>
+</html>

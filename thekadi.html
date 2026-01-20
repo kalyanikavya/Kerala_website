@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Thekkady Tourism</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+}
+
+/* ---------- NAVBAR ---------- */
+header{
+    background:#0b3c5d;
+    padding:15px 40px;
+}
+
+.nav-area{
+    list-style:none;
+    display:flex;
+    justify-content:flex-end;
+}
+
+.nav-area li{
+    margin-left:20px;
+}
+
+.nav-area li a{
+    text-decoration:none;
+    color:#ffffff;
+    font-size:16px;
+    padding:8px 15px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.nav-area li a:hover,
+.nav-area li a.active{
+    background:#1abc9c;
+    color:black;
+}
+
+/* ---------- HEADINGS ---------- */
+h1{
+    text-align:center;
+    margin:25px 0;
+    color:#0b3c5d;
+    font-size:32px;
+}
+
+h2{
+    color:#1abc9c;
+}
+
+/* ---------- HERO IMAGE ---------- */
+.gallery img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* ---------- CARD SECTION ---------- */
+.new{
+    max-width:1200px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+}
+
+.image{
+    width:250px;
+    margin:15px;
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.image img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+
+.image:hover{
+    transform:scale(1.05);
+}
+
+.desc{
+    text-align:center;
+    padding:10px;
+    font-weight:bold;
+    background:#f1f1f1;
+}
+
+/* ---------- LOCATION ---------- */
+.a{
+    max-width:1100px;
+    margin:40px auto;
+    background:#ffffff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ---------- FOOTER ---------- */
+.footer{
+    background:#2c3e50;
+    color:white;
+    padding:30px;
+    margin-top:40px;
+}
+
+.footer table{
+    margin:auto;
+}
+
+/* ---------- PAGINATION ---------- */
+.pagination{
+    display:flex;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.pagination a{
+    padding:10px 15px;
+    margin:0 5px;
+    text-decoration:none;
+    color:black;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+.pagination a.active{
+    background:#1abc9c;
+    color:white;
+}
+
+.pagination a:hover{
+    background:#ddd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<ul class="nav-area">
+    <li><a href="home.html">HOME</a></li>
+    <li><a href="home.html">EXPERIENCE</a></li>
+    <li><a class="active" href="#">WHERE TO GO</a></li>
+    <li><a href="home.html">THINGS TO DO</a></li>
+    <li><a href="signin.html">SIGN IN</a></li>
+    <li><a href="signup.html">SIGN UP</a></li>
+</ul>
+</header>
+
+<h1>WELCOME TO THEKKADY TOURISM</h1>
+
+<div class="gallery">
+<img src="https://www.ashokaholidays.com/wp-content/uploads/2019/07/Thekkady.jpg">
+</div>
+
+<h1>TOP ATTRACTIONS IN THEKKADY</h1>
+
+<div class="new">
+<div class="image">
+<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/03/06/5d/elephant-junction.jpg">
+<div class="desc">Elephant Junction</div>
+</div>
+
+<div class="image">
+<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/5d/0d/82/water-fall-in-gavi.jpg">
+<div class="desc">Gavi Forest</div>
+</div>
+
+<div class="image">
+<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/c5/a7/4e/car-parking.jpg">
+<div class="desc">Green Park</div>
+</div>
+
+<div class="image">
+<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/01/cc/d2/39/periyar-tiger-reserve.jpg">
+<div class="desc">Periyar Dam</div>
+</div>
+</div>
+
+<div class="a">
+<h2>LOCATION</h2>
+<p>
+Thekkady is located near Kumily in Kerala and is famous for Periyar Wildlife Sanctuary,
+rich forests and scenic beauty.
+</p>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125889.66569155642!2d77.02761505220346!3d9.59078178697071"
+width="100%" height="300" style="border:0;" loading="lazy"></iframe>
+</div>
+
+<div class="footer">
+<center>
+<p><b>Department of Tourism, Government of Kerala</b></p>
+<p>Phone: +91 471 2321132 | Email: info@keralatourism.org</p>
+</center>
+
+<div class="pagination">
+<a href="#">&laquo;</a>
+<a class="active" href="#">1</a>
+<a href="#">2</a>
+<a href="#">3</a>
+<a href="#">&raquo;</a>
+</div>
+</div>
+
+</body>
+</html>

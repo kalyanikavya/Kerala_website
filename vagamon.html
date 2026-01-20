@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vagamon Tourism</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", Tahoma, sans-serif;
+}
+
+body{
+    background:#eaf6ff;
+    line-height:1.7;
+}
+
+/* ---------- NAVBAR ---------- */
+nav{
+    background:#2f2f78;
+    padding:15px 40px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:flex-end;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    padding:8px 15px;
+    border-radius:20px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    background:#1abc9c;
+    color:black;
+}
+
+/* ---------- HEADER ---------- */
+.header-title{
+    background:#2f2f78;
+    color:white;
+    padding:15px;
+}
+
+.header-title h2{
+    margin-left:30px;
+}
+
+/* ---------- HERO IMAGE ---------- */
+.hero{
+    display:flex;
+    justify-content:center;
+    margin:30px 0;
+}
+
+.hero img{
+    width:90%;
+    max-width:1100px;
+    height:480px;
+    border-radius:15px;
+    object-fit:cover;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ---------- CONTENT ---------- */
+.section{
+    max-width:1100px;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.section h4{
+    font-size:22px;
+    color:#2f2f78;
+    margin-bottom:15px;
+}
+
+.section p{
+    font-size:17px;
+    text-align:justify;
+    margin-bottom:15px;
+}
+
+/* ---------- VIDEO ---------- */
+.video{
+    display:flex;
+    justify-content:center;
+    margin:30px 0;
+}
+
+.video iframe{
+    width:90%;
+    max-width:800px;
+    height:450px;
+    border-radius:12px;
+}
+
+/* ---------- MAP ---------- */
+.map{
+    display:flex;
+    justify-content:center;
+    margin:25px 0;
+}
+
+.map iframe{
+    border-radius:12px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer{
+    background:#2f2f78;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+    <li><a href="home.html">HOME</a></li>
+    <li><a href="home.html">EXPERIENCE IN KERALA</a></li>
+    <li><a class="active" href="home.html">WHERE TO GO</a></li>
+    <li><a href="home.html">THINGS TO DO</a></li>
+    <li><a href="signin.html">SIGN IN</a></li>
+    <li><a href="signup.html">SIGN UP</a></li>
+</ul>
+</nav>
+
+<div class="header-title">
+    <h2>Vagamon</h2>
+</div>
+
+<div class="hero">
+    <img src="https://www.holidify.com/images/bgImages/VAGAMON.jpg">
+</div>
+
+<div class="section">
+<h4>Vagamon Kerala Travel Guide</h4>
+
+<p>
+Vagamon is a year-round tourist destination in Kerala. The hill station enjoys
+pleasant climate throughout the year and offers a different charm in each season.
+Winters bring misty beauty, summers feel lively, and monsoons paint the hills green.
+</p>
+
+<p>
+Located on the Kottayam–Idukki border at an altitude of about 1,100 meters,
+Vagamon is known for its untouched beauty and is a paradise for adventure lovers.
+</p>
+
+<div class="video">
+<!-- SAME YOUTUBE LINK -->
+<iframe src="https://www.youtube.com/embed/IYpaVJXaboY"
+allowfullscreen></iframe>
+</div>
+
+<p><b>Best Places to Visit in Vagamon:</b></p>
+<p>
+1. Kurisumala<br>
+2. Mundakayam Ghat<br>
+3. Kurisumala Dairy Farm
+</p>
+
+<p><b>Location:</b> Kottayam–Idukki Border</p>
+
+<div class="map">
+<!-- SAME MAP LINK -->
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62929.511488667275!2d76.86848321726217!3d9.672969339727752!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b07b486067afccb%3A0xe78789cc4d9eabb9!2sVagamon%2C%20Kerala!5e0!3m2!1sen!2sin!4v1652506747125!5m2!1sen!2sin"
+width="400" height="300" loading="lazy"></iframe>
+</div>
+
+</div>
+
+<div class="footer">
+<p>
+Kerala Tourism © | info@keralatourism.org
+</p>
+</div>
+
+</body>
+</html>

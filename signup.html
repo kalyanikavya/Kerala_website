@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sign Up</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== BODY BACKGROUND ===== */
+body{
+    min-height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://qph.fs.quoracdn.net/main-qimg-831bfa4045e6357aee17b0c96379e6b4");
+    background-size:cover;
+    background-position:center;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    display:flex;
+    justify-content:flex-end;
+    padding:20px 40px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    padding:8px 16px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#00ffd5;
+    color:black;
+}
+
+/* ===== SIGNUP CARD ===== */
+.signup{
+    width:380px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    margin:80px auto;
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* ===== FORM ===== */
+.signup h1{
+    text-align:center;
+    color:#0a6cf1;
+    margin-bottom:20px;
+}
+
+.signup label{
+    font-weight:600;
+    color:#444;
+}
+
+.signup input{
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+/* ===== BUTTON ===== */
+.signup button{
+    width:100%;
+    padding:10px;
+    background:#0a6cf1;
+    border:none;
+    border-radius:25px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.signup button:hover{
+    background:#00ffd5;
+    color:black;
+}
+
+/* ===== TEXT ===== */
+.signup p{
+    text-align:center;
+    font-size:13px;
+    margin-top:15px;
+    color:#555;
+}
+
+.signup p a{
+    color:#0a6cf1;
+    text-decoration:none;
+}
+
+.signup p a:hover{
+    text-decoration:underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:600px){
+    .signup{
+        width:90%;
+    }
+    nav{
+        justify-content:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="signin.html">Sign In</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+    </ul>
+</nav>
+
+<div class="signup">
+    <form>
+        <h1>Create Account</h1>
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm password" required>
+
+        <button type="submit">Sign Up</button>
+
+        <p>
+            Password must be at least 8 characters with a number & lowercase letter.
+            <a href="#">Learn more</a>
+        </p>
+
+        <p>
+            By signing up, you agree to our
+            <a href="#">Terms & Conditions</a> and
+            <a href="#">Privacy Policy</a>
+        </p>
+    </form>
+</div>
+
+</body>
+</html>
